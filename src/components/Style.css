@@ -1,0 +1,23 @@
+.div1{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   background-color: aquamarine;
+}
+
+h1{
+    color: blueviolet;
+}
+
+.btn1 {
+    background-color: red;
+    border-radius: 10px;
+}
+.btn2{
+    margin-top: 10px;
+    background-color: rgb(92, 180, 92);
+}
+input{
+   margin-left: 200px;
+   background-color: rgb(119, 171, 219);
+}
